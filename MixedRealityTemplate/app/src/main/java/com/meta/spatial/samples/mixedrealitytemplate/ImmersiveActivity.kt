@@ -15,7 +15,6 @@ import com.meta.spatial.core.SpatialSDKExperimentalAPI
 import com.meta.spatial.core.Vector3
 import com.meta.spatial.datamodelinspector.DataModelInspectorFeature
 import com.meta.spatial.debugtools.HotReloadFeature
-import com.meta.spatial.isdk.IsdkFeature
 import com.meta.spatial.okhttp3.OkHttpAssetFetcher
 import com.meta.spatial.ovrmetrics.OVRMetricsDataModel
 import com.meta.spatial.ovrmetrics.OVRMetricsFeature
@@ -45,7 +44,6 @@ class ImmersiveActivity : AppSystemActivity() {
     val features = mutableListOf<SpatialFeature>(
         VRFeature(this),
         ComposeFeature(),
-        IsdkFeature(this, spatial, systemManager),
     )
     if (BuildConfig.DEBUG) {
       features.add(CastInputForwardFeature(this))
