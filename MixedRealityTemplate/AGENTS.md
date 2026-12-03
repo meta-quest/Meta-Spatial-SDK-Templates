@@ -32,7 +32,7 @@ systemManager.registerSystem(MySystem())
 
 ## Docs
 
-https://developers.meta.com/horizon/llmstxt/documentation/spatial-sdk/llms.txt/
+https://developers.meta.com/vr/llmstxt/documentation/spatial-sdk/llms.txt/
 
 ## Meta Spatial Editor
 Meta Spatial Editor is a spatial composition tool for Spatial SDK. Import, organize, and transform your assets into visual compositions and export them into Spatial SDK projects.
@@ -48,9 +48,9 @@ mse-agent is the Meta Spatial Editor command-line tool for creating and modifyin
 **Before You Start**
  - Check Meta Spatial Editor is installed — verify the mse-agent path exists
  - If Meta Spatial Editor is not installed, download it from:
-   - Mac: https://developers.meta.com/horizon/downloads/package/meta-spatial-editor-for-mac/
-   - Windows: https://developers.meta.com/horizon/downloads/package/meta-spatial-editor-for-windows/
-   - Linux (headless CLI only): https://developers.meta.com/horizon/downloads/package/meta-spatial-editor-cli-for-linux/
+   - Mac: https://developers.meta.com/vr/downloads/package/meta-spatial-editor-for-mac/
+   - Windows: https://developers.meta.com/vr/downloads/package/meta-spatial-editor-for-windows/
+   - Linux (headless CLI only): https://developers.meta.com/vr/downloads/package/meta-spatial-editor-cli-for-linux/
  - Launch Meta Spatial Editor with the project scene (Run below commands from the project root directory):
    - **Important:** The editor is a long-running GUI process. You must launch it in the background so it does not block your current process. On Mac, open already returns immediately. On Windows, use start to spawn a separate process. On Linux, the Meta Spatial Editor runs in headless mode. Always wait a few seconds after launching before running mse-agent ping to confirm the editor is ready.
    - Mac: `open -a "/Applications/Meta Spatial Editor.app" "app/scenes/Main.metaspatial"`

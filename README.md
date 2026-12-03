@@ -1,6 +1,6 @@
 # Meta Spatial SDK Templates
 
-This repository is a collection of code samples that demonstrate the capabilities of Meta Spatial SDK. [Meta Spatial SDK](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-overview) is a new way to build immersive apps for Meta Horizon OS. Meta Spatial SDK lets you combine the rich ecosystem of Android development and the unique capabilities of Meta Quest via accessible APIs.
+This repository is a collection of code samples that demonstrate the capabilities of Meta Spatial SDK. [Meta Spatial SDK](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-overview) is a new way to build immersive apps for Meta Horizon OS. Meta Spatial SDK lets you combine the rich ecosystem of Android development and the unique capabilities of Meta Quest via accessible APIs.
 
 The samples in this repository are used for New Project Templates by the [Meta Horizon](https://plugins.jetbrains.com/plugin/26861-meta-horizon) Plugin for Android Studio. Each sample project includes source code, build scripts, and documentation to help developers understand how to use the SDK to build their own spatially-aware applications.
 
@@ -12,7 +12,7 @@ To try out these sample apps, you will need:
 - Mac or Windows
   - [Android Studio Narwhal (2025.1.1) or newer](https://developer.android.com/studio) — required for Android Gradle Plugin 8.11
   - JDK 17 (bundled with Android Studio; needed separately only if you build from the command line)
-  - [Meta Spatial Editor](https://developers.meta.com/horizon/downloads/spatial-sdk/)
+  - [Meta Spatial Editor](https://developers.meta.com/vr/downloads/spatial-sdk/)
 
 ## Build tooling
 
@@ -49,7 +49,7 @@ Then, to build and run a sample:
 
 **Notes**:
 
-- The templates require you to install [Meta Spatial Editor](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-editor-overview).
+- The templates require you to install [Meta Spatial Editor](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-editor-overview).
 
 ## Templates
 
@@ -59,15 +59,15 @@ We currently have 1 template app:
 
 ## Documentation
 
-The documentation for Meta Spatial SDK can be found [here](https://developers.meta.com/horizon/develop/spatial-sdk).
+The documentation for Meta Spatial SDK can be found [here](https://developers.meta.com/vr/develop/spatial-sdk).
 
 ## Release Notes
 
-Find our official release notes [here](https://developers.meta.com/horizon/release-notes/?search_key=spatial-sdk).
+Find our official release notes [here](https://developers.meta.com/vr/release-notes/?search_key=spatial-sdk).
 
 ## Spatial SDK Gradle Plugin
 
-The samples all include the Spatial SDK Gradle Plugin in their build files. This plugin is used for the [Spatial Editor integration](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-editor#use-the-spatial-sdk-gradle-plugin) and for build-related features like [custom shaders](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-custom-shaders).
+The samples all include the Spatial SDK Gradle Plugin in their build files. This plugin is used for the [Spatial Editor integration](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-editor#use-the-spatial-sdk-gradle-plugin) and for build-related features like [custom shaders](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-custom-shaders).
 
 Meta collects telemetry data from the Spatial SDK Gradle Plugin to help improve MPT Products. You can read the [Supplemental Meta Platforms Technologies Privacy Policy](https://www.meta.com/legal/privacy-policy/) to learn more.
 

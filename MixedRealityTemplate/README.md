@@ -4,12 +4,12 @@ This template is a starting point for creating a new Mixed Reality (MR) Meta Spa
 
 ## Meta Spatial Editor
 
-This template requires you to install [Meta Spatial Editor](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-editor-overview).
+This template requires you to install [Meta Spatial Editor](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-editor-overview).
 Edit the scene by opening app/scenes/Main.metaspatial with Meta Spatial Editor.
 
 ## Spatial SDK Gradle Plugin
 
-This template includes the Spatial SDK Gradle Plugin in its build files. This plugin is used for the [Spatial Editor integration](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-editor#use-the-spatial-sdk-gradle-plugin) and for build-related features like [custom shaders](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-custom-shaders).
+This template includes the Spatial SDK Gradle Plugin in its build files. This plugin is used for the [Spatial Editor integration](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-editor#use-the-spatial-sdk-gradle-plugin) and for build-related features like [custom shaders](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-custom-shaders).
 
 Meta collects telemetry data from the Spatial SDK Gradle Plugin to help improve MPT Products. You can read the [Supplemental Meta Platforms Technologies Privacy Policy](https://www.meta.com/legal/privacy-policy/) to learn more.
 

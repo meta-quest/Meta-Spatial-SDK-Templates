@@ -57,7 +57,7 @@ dependencies {
   androidTestImplementation(libs.androidx.espresso.core)
 
   // This project incorporates the Meta Spatial SDK, licensed under the Meta Platforms Technologies
-  // SDK License Agreement available at https://developers.meta.com/horizon/licenses/oculussdk/
+  // SDK License Agreement available at https://developers.meta.com/vr/licenses/oculussdk/
   // Meta Spatial SDK libs
   implementation(libs.meta.spatial.sdk.base)
   implementation(libs.meta.spatial.sdk.ovrmetrics)
